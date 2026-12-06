@@ -1,0 +1,5 @@
+Experiment,Dataset Records,Test Records,Prediction Agreement (%),Baseline Accuracy (%),Modified Accuracy (%),Accuracy Difference (pp),Full Tests,Full Failures,Component Tests,Component Failures,Selective Tests,Selective Failures,Test Reduction (%)
+Image inversion,120,30,96.67,93.33,96.67,3.33,10,0,1,0,4,0,60.0
+Image scaling,120,30,50.0,93.33,50.0,-43.33,10,1,1,0,4,1,60.0
+Text,120,30,100.0,93.33,93.33,0.0,10,1,1,0,5,1,50.0
+Tabular,120,30,100.0,93.33,93.33,0.0,10,1,1,0,5,1,50.0
